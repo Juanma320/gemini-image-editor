@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Editor",
+  "description": "Edit your photos using natural language prompts powered by Gemini 2.5 Flash Image. Remove objects, change backgrounds, or add elements with simple text commands.",
+  "requestFramePermissions": []
+}
